@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Video Search App</title>
+  <link rel="stylesheet" href="video.css">
+</head>
+<body>
+
+  <header>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search video...">
+      <button onclick="searchVideo()">Search</button>
+    </div>
+  </header>
+
+  <section class="videos" id="videoContainer">
+
+    <div class="video-card" data-title="turinyamibwa">
+      <video controls>
+        <source src="/turinyamibwa.mp4" type="video/mp4">
+      </video>
+      <div class="title">turinyamibwa</div>
+    </div>
+
+    <div class="video-card" data-title="champions doing">
+      <video controls>
+        <source src="/champions doing.mp4" type="video/mp4">
+      </video>
+      <div class="title">champions doing</div>
+    </div>
+
+    <div class="video-card" data-title="igitari">
+      <video controls>
+        <source src="/igitari.mp4" type="video/mp4">
+      </video>
+      <div class="title">igitari</div>
+    </div>
+
+  </section>
+
+  <script src="video.js">
+   
+  </script>
+
+</body>
+</html>
